@@ -1,7 +1,7 @@
 # Sequence Diagram - Image Processing System
 
 **Date:** 2025-02-18 05:00:52 UTC
-**Author:** pintu kumar
+**Author:** maintainer kumar
 
 ## 1. CSV Upload Sequence
 

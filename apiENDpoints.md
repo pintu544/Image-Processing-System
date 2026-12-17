@@ -1,7 +1,7 @@
 # API Endpoints - Image Processing System
 
 **Date:** 2025-02-18 06:13:32 UTC
-**Author:** pintu kumar
+**Author:** maintainer kumar
 
 ## 1. Upload API
 

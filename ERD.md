@@ -1,7 +1,7 @@
 # Entity Relationship Diagram (ERD) - Image Processing System
 
 **Date:** 2025-02-18 04:58:42 UTC
-**Author:** pintu kumar
+**Author:** maintainer kumar
 
 ### Diagram
 

@@ -1,7 +1,7 @@
 # Low-Level Design Document - Image Processing System
 
 **Date:** 2025-02-18
-**Author:** pintu kumar
+**Author:** maintainer kumar
 
 ## 1. System Architecture Overview
 
